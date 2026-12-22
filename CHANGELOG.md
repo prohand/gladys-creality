@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.0.2] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [0.0.1] - 2026-11-20
 
 ### Added
@@ -29,5 +33,6 @@ All notable changes to this integration are documented here. The format follows
 - Actions: "Test the connection", "Identify a printer" (blinks its light).
 - Texts and documentation in English, French, German and Spanish.
 
-[Unreleased]: https://github.com/prohand/gladys-creality/compare/v0.0.1...HEAD
+[Unreleased]: https://github.com/prohand/gladys-creality/compare/v0.0.2...HEAD
+[0.0.2]: https://github.com/prohand/gladys-creality/compare/v0.0.1...v0.0.2
 [0.0.1]: https://github.com/prohand/gladys-creality/releases/tag/v0.0.1
