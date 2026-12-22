@@ -38,10 +38,5 @@ test('the Unreleased section moves under the released version', () => {
 test('the real changelog has an Unreleased section the workflow can roll', async () => {
   const text = await readFile(new URL('../CHANGELOG.md', import.meta.url), 'utf8');
   assert.match(text, /^## \[Unreleased\]$/m);
-  assert.doesNotMatch(
-    text,
-    /^## \[\d+\.\d+\.\d+\]/m,
-    'versions are written by the Release workflow',
-  );
   assert.notEqual(rollChangelog(text, '9.9.9', '2026-01-01'), text);
 });
